@@ -4,7 +4,7 @@ A self-contained, responsive, dark-themed portfolio website.
 
 ## Files
 - `index.html` — complete website (CSS and JavaScript are included in this single file)
-- `assets/Sahil_Bodke_CV.pdf` — CV used by the Download CV button
+- `Sahil_Bodke_CV.pdf` — CV used by the Download CV button
 
 ## Publish with GitHub Pages
 1. Create a **public** repository named `Sahil242424.github.io`.
