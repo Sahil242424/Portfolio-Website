@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sahil Bodke — Data Science, Data Analytics and Business Intelligence portfolio.">
+  <meta name="theme-color" content="#080d1a">
+  <title>Sahil Bodke | Data & Analytics Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#080d1a;--panel:#101a2d;--panel2:#14213a;--text:#edf3ff;--muted:#a6b2c9;--soft:#71809c;--line:rgba(164,183,221,.15);--cyan:#65e2e5;--violet:#a99aff;--green:#70e0b2;--display:'Space Grotesk',sans-serif;--body:'DM Sans',sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body);line-height:1.65;overflow-x:hidden}a{color:inherit;text-decoration:none}.container{width:min(1160px,calc(100% - 48px));margin:auto}
+    .bg-glow{position:absolute;z-index:-1;border-radius:50%;filter:blur(100px);opacity:.16;pointer-events:none}.glow-a{width:430px;height:430px;right:-170px;top:50px;background:#6554dc}.glow-b{width:350px;height:350px;left:-180px;top:900px;background:#0c9caa}
+    header{position:sticky;top:0;z-index:30;background:rgba(8,13,26,.88);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}nav{height:74px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;font:700 15px var(--display)}.brand-icon{width:36px;height:36px;display:grid;place-items:center;border-radius:11px;background:linear-gradient(135deg,#8b7cf6,#51d6d8);color:#07111d;font-size:12px}.brand b{color:var(--cyan)}.navlinks{display:flex;align-items:center;gap:28px;color:var(--muted);font-size:12px;font-weight:600}.navlinks a:hover{color:var(--cyan)}.navlinks .nav-contact{padding:9px 14px;border:1px solid var(--line);border-radius:8px;color:var(--text)}.menu{display:none;background:none;border:0;color:var(--text);font-size:24px}
+    .hero{min-height:620px;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:45px;padding-top:55px;padding-bottom:70px}.status{display:inline-flex;align-items:center;gap:9px;padding:7px 12px;border:1px solid rgba(112,224,178,.22);border-radius:30px;background:rgba(112,224,178,.06);color:#9ce9c9;font-size:9px;font-weight:700;letter-spacing:1px}.status i{width:7px;height:7px;background:var(--green);border-radius:50%;box-shadow:0 0 0 4px rgba(112,224,178,.12)}.eyebrow{color:var(--cyan);font-size:10px;font-weight:700;letter-spacing:2px;margin:26px 0 13px}.hero h1,.section-title,.contact h2{font:600 clamp(43px,5vw,66px)/1.08 var(--display);letter-spacing:-2.7px;margin:0}.gradient{background:linear-gradient(100deg,#7be5e2,#aaa0ff);background-clip:text;-webkit-background-clip:text;color:transparent}.hero-copy>p:not(.eyebrow){max-width:600px;color:var(--muted);font-size:14px;margin:23px 0 26px}.hero-copy strong{color:var(--text)}.actions{display:flex;gap:11px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 17px;border-radius:9px;font-size:11px;font-weight:700;transition:.2s}.btn:hover{transform:translateY(-2px)}.primary{background:linear-gradient(110deg,#8c80f5,#55d5d8);color:#07111d}.secondary{border:1px solid var(--line);background:rgba(255,255,255,.025)}.socials{display:flex;gap:22px;margin-top:29px;color:var(--soft);font-size:11px;font-weight:600}.socials a:hover{color:var(--cyan)}
+    .visual{min-height:370px;position:relative;display:grid;place-items:center}.visual:before{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:linear-gradient(135deg,#7468ed,#28b9c4);filter:blur(85px);opacity:.25}.dash{position:relative;width:min(100%,430px);padding:24px;border:1px solid rgba(168,190,230,.22);border-radius:17px;background:linear-gradient(145deg,rgba(24,37,64,.97),rgba(13,22,41,.97));box-shadow:0 30px 80px #0006;transform:rotate(-2deg)}.dash-head{display:flex;justify-content:space-between;align-items:center}.dash-label{font-size:8px;letter-spacing:1.5px;color:var(--soft);font-weight:700}.dash h3{font:600 20px var(--display);margin:4px 0}.live{font-size:8px;color:var(--green);background:#70e0b21a;padding:5px 8px;border-radius:20px}.chart{height:170px;margin-top:20px;display:flex;align-items:end;justify-content:space-around;gap:10px;padding:0 8px 0 22px;border-bottom:1px solid var(--line);background:repeating-linear-gradient(to bottom,transparent 0,transparent 41px,#a0b4dc18 42px)}.chart span{width:9%;border-radius:5px 5px 0 0;background:linear-gradient(to top,#7064e7,#5de0e2);height:var(--h)}.months{display:flex;justify-content:space-around;margin:8px 0 18px 20px;color:var(--soft);font-size:7px}.dash-foot{display:grid;grid-template-columns:1fr 1fr;gap:10px}.dash-foot div{padding:10px;border:1px solid var(--line);border-radius:8px}.dash-foot small{display:block;color:var(--soft);font-size:8px;letter-spacing:1px}.dash-foot b{font-size:10px}.float{position:absolute;padding:8px 12px;border:1px solid var(--line);border-radius:9px;background:#17243c;box-shadow:0 10px 30px #0006;font-size:10px;font-weight:700}.float-a{left:0;top:32px}.float-b{right:0;top:100px}.float-c{left:8px;bottom:14px}
+    .stats{display:grid;grid-template-columns:repeat(4,1fr);padding:24px 0;border-block:1px solid var(--line)}.stats div{text-align:center;border-right:1px solid var(--line)}.stats div:last-child{border:0}.stats strong{display:block;font:600 24px var(--display)}.stats span{font-size:10px;color:var(--soft)}
+    section.block{padding:96px 0}.section-title{font-size:clamp(35px,4vw,49px);letter-spacing:-2px}.sub-title{color:#8491aa}.section-intro{max-width:560px;color:var(--muted);font-size:13px;margin:15px 0 0}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:85px;margin-top:42px}.about-text p{color:var(--muted);font-size:13px;margin:0 0 16px}.about-highlights{border-top:1px solid var(--line)}.highlight{display:flex;gap:18px;padding:18px 0;border-bottom:1px solid var(--line)}.highlight .num{font:600 12px var(--display);color:var(--cyan)}.highlight h3{font:600 15px var(--display);margin:0 0 3px}.highlight p{font-size:11px;color:var(--soft);margin:0}
+    .alt{background:linear-gradient(180deg,#111b2eaa,#101a2baa);border-block:1px solid #a4b7dd12}.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:38px}.skill{padding:22px 19px;border:1px solid var(--line);border-radius:13px;background:#ffffff05}.skill-icon{width:36px;height:36px;border-radius:9px;background:#65e2e51a;color:var(--cyan);display:grid;place-items:center;margin-bottom:16px}.skill h3{font:600 14px var(--display);margin:0 0 12px}.tags{display:flex;flex-wrap:wrap;gap:6px}.tags span{font-size:9px;color:#c0cbe0;padding:5px 7px;border:1px solid var(--line);border-radius:5px}
+    .project-head{display:flex;justify-content:space-between;align-items:end;gap:30px}.project-head .section-intro{max-width:360px}.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:38px}.project{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#ffffff04;transition:.23s}.project:hover{transform:translateY(-4px);border-color:#65e2e55c}.project-banner{height:155px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}.banner-zepto{background:radial-gradient(circle,#27456a,#111c35 72%)}.banner-coffee{background:radial-gradient(circle,#18534a,#112b34 72%)}.banner-water{background:radial-gradient(circle,#15546d,#10273b 72%)}.banner-tomato{background:radial-gradient(circle,#5c2b4b,#241b3d 72%)}.banner-traffic{background:radial-gradient(circle,#66532b,#2a2633 72%)}.banner-sentiment{background:radial-gradient(circle,#384a78,#171d38 72%)}.banner-research{background:radial-gradient(circle,#3c3d78,#171d38 72%)}.visual-mark{font:600 38px var(--display);color:#d8f5ff;text-shadow:0 0 25px #65e2e577}.banner-caption{position:absolute;bottom:12px;left:15px;font-size:8px;letter-spacing:1.4px;color:#c4d4ed;font-weight:700}.project-body{padding:20px}.project-meta{display:flex;justify-content:space-between;gap:10px;color:var(--soft);font-size:8px;font-weight:700;letter-spacing:1px}.project h3{font:600 19px var(--display);margin:10px 0 7px}.project p{color:var(--muted);font-size:11px;min-height:57px;margin:0 0 14px}.project .tags{margin-bottom:17px}.project-link{display:inline-flex;gap:7px;color:var(--cyan);font-size:10px;font-weight:700}.project-link:hover{text-decoration:underline}.project-note{color:var(--soft);font-size:9px;margin-top:8px}
+    .education{display:grid;grid-template-columns:1fr 1fr;gap:85px}.timeline{border-left:1px solid #65e2e555;padding-left:27px}.item{position:relative;padding-bottom:28px}.dot{position:absolute;left:-33px;top:5px;width:10px;height:10px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 5px #65e2e51a}.date{color:var(--cyan);font-size:9px;font-weight:700;letter-spacing:1.4px}.item h3{font:600 17px var(--display);margin:5px 0}.item p{font-size:11px;color:var(--soft);margin:2px 0}.item .place{color:#d3dced}
+    .experience{display:grid;grid-template-columns:1fr 1fr;gap:45px;margin-top:36px}.experience-card{border:1px solid var(--line);border-radius:13px;padding:23px;background:#ffffff04}.experience-card h3{font:600 17px var(--display);margin:0 0 5px}.experience-card .meta{color:var(--cyan);font-size:10px}.experience-card ul{padding-left:18px;color:var(--muted);font-size:11px}.certs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:30px}.cert{padding:13px 15px;border:1px solid var(--line);border-radius:8px;color:#d5def0;font-size:11px;background:#ffffff04}
+    .contact{padding:35px 0 80px}.contact-card{position:relative;overflow:hidden;padding:58px 65px;border:1px solid #a4b7dd30;border-radius:18px;background:linear-gradient(115deg,#172644,#171b38 62%,#15313c)}.contact-card:after{content:"";position:absolute;right:-100px;top:-170px;width:330px;height:330px;border-radius:50%;background:#6c65e8;filter:blur(100px);opacity:.2}.contact-card>*{position:relative;z-index:1}.contact h2{font-size:clamp(40px,5vw,57px)}.contact-copy{max-width:580px;color:var(--muted);font-size:12px;margin:18px 0 23px}.contact-links{display:flex;flex-wrap:wrap;gap:10px}.contact-detail{margin-top:22px;display:flex;flex-wrap:wrap;gap:20px;color:#c5d0e4;font-size:10px}.footer{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:23px 0 32px;border-top:1px solid var(--line);color:var(--soft);font-size:10px}.footer a:hover{color:var(--cyan)}
+    @media(max-width:900px){.hero{gap:15px}.skills{grid-template-columns:1fr 1fr}.about-grid,.education{gap:40px}.project-head{align-items:start;flex-direction:column}}
+    @media(max-width:680px){.container{width:calc(100% - 34px)}nav{height:66px}.menu{display:block}.navlinks{display:none;position:absolute;top:66px;left:0;right:0;padding:20px 24px 24px;background:#101a2d;flex-direction:column;align-items:stretch;gap:16px;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.nav-contact{text-align:center}.hero{grid-template-columns:1fr;padding-top:55px;padding-bottom:35px;gap:5px}.hero h1{font-size:45px}.visual{min-height:320px;margin:0 -12px}.dash{width:90%}.float-a{left:0}.float-b{right:0}.stats{grid-template-columns:1fr 1fr;row-gap:18px}.stats div:nth-child(2){border:0}.stats strong{font-size:21px}section.block{padding:70px 0}.about-grid,.education,.experience{grid-template-columns:1fr;gap:30px}.skills,.projects,.certs{grid-template-columns:1fr}.project p{min-height:0}.contact-card{padding:38px 24px}.footer{flex-wrap:wrap}.footer span{width:100%}}
+  </style>
+</head>
+<body>
+  <div class="bg-glow glow-a"></div><div class="bg-glow glow-b"></div>
+  <header>
+    <nav class="container">
+      <a class="brand" href="#home"><span class="brand-icon">SB</span><span>SAHIL BODKE</a>
+      <button class="menu" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <div class="navlinks">
+        <a href="#about">About</a><a href="#skills">Tech Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a class="nav-contact" href="#contact">Contact ↗</a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <div class="status"><i></i> OPEN TO OPPORTUNITIES · United Arab Emirates</div>
+        <p class="eyebrow">DATA SCIENCE · DATA ANALYTICS · BUSINESS INTELLIGENCE</p>
+        <h1>Turning data into<br><span class="gradient">meaningful decisions.</span></h1>
+        <p>Hi, I'm <strong>Sahil Bodke</strong> — a completed M.Sc. Data Science graduate from Heriot-Watt University Dubai. I have a foundation in data analytics, statistics, programming and business intelligence, with hands-on experience in Python, SQL, Excel and Power BI.</p>
+        <div class="actions"><a class="btn primary" href="assets/Sahil_Bodke_CV.pdf" download>Download CV ↓</a></div>
+      </div>
+      <div class="visual" aria-label="Decorative analytics dashboard illustration">
+        <div class="dash"><div class="dash-head"><div><span class="dash-label">DATA & INSIGHTS</span><h3>Explore. Analyse. Explain.</h3></div><span class="live">● PORTFOLIO</span></div>
+          <div class="chart"><span style="--h:38%"></span><span style="--h:58%"></span><span style="--h:49%"></span><span style="--h:77%"></span><span style="--h:63%"></span><span style="--h:91%"></span><span style="--h:79%"></span><span style="--h:100%"></span></div>
+          <div class="months"><span>JAN</span><span>FEB</span><span>MAR</span><span>APR</span><span>MAY</span><span>JUN</span><span>JUL</span><span>AUG</span></div>
+          <div class="dash-foot"><div><small>ANALYTICS</small><b>Find patterns</b></div><div><small>DATA SCIENCE</small><b>Build models</b></div></div>
+        </div>
+        <span class="float float-a">⌘ Python</span><span class="float float-b">▥ SQL</span><span class="float float-c">▥ Power BI</span><span class="float float-d">◇ Excel</span>
+      </div>
+    </section>
+    <div class="stats container"><div><strong>MSc</strong><span>Data Science</span></div><div><strong>3</strong><span>Academic degrees</span></div><div><strong>7</strong><span>Public GitHub projects shown</span></div><div><strong>UAE</strong><span>Dubai, United Arab Emirates</span></div></div>
+
+    <section class="block container" id="about">
+      <h2 class="section-title">About Me</h2><p class="section-intro">Curious about data & Focused on useful insights.</p>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>Results-driven technology and data professional with a completed M.Sc. in Data Science from Heriot-Watt University Dubai. My background combines data analytics, statistics, programming and business intelligence.</p>
+          <p>I work with data cleaning, exploratory analysis, predictive modelling and interactive dashboard development. I enjoy translating data into clear findings that can support business and operational decisions.</p>
+          <p>My portfolio includes business intelligence dashboards, sales analysis and machine learning projects. I am interested in entry-level opportunities in Data Analytics, Data Science and Business Intelligence.</p>
+        </div>
+        <div class="about-highlights">
+          <div class="highlight"><span class="num">01</span><div><h3>Exploratory data analysis</h3><p>Data cleaning, statistical analysis and feature engineering.</p></div></div>
+          <div class="highlight"><span class="num">02</span><div><h3>Business intelligence</h3><p>Data visualisation, reporting, KPI dashboards and ETL.</p></div></div>
+          <div class="highlight"><span class="num">03</span><div><h3>Predictive modelling</h3><p>Machine learning classification and model interpretation.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block alt" id="skills"><div class="container">
+      <h2 class="section-title">Tech Skills</h2><p class="section-intro">Technical capabilities and tools listed in my CV.</p>
+      <div class="skills">
+        <article class="skill"><div class="skill-icon">⌘</div><h3>Programming</h3><div class="tags"><span>Python</span><span>SQL</span><span>R</span></div></article>
+        <article class="skill"><div class="skill-icon">▥</div><h3>BI & reporting</h3><div class="tags"><span>Power BI</span><span>DAX</span><span>Power Query</span><span>MS Excel</span><span>PivotTables</span><span>XLOOKUP / VLOOKUP</span><span>Power Pivot</span></div></article>
+        <article class="skill"><div class="skill-icon">⌁</div><h3>Data & machine learning</h3><div class="tags"><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span><span>TensorFlow / Keras</span><span>SHAP</span></div></article>
+        <article class="skill"><div class="skill-icon">◇</div><h3>Analytics & tools</h3><div class="tags"><span>Data Cleaning</span><span>EDA</span><span>ETL</span><span>Feature Engineering</span><span>Statistical Analysis</span><span>Data Modelling</span><span>Git</span><span>GitHub</span><span>GitLab</span><span>Jupyter</span><span>Google Analytics</span><span>WordPress</span><span>MS Office</span></div></article>
+      </div>
+    </div></section>
+
+    <section class="block container" id="projects">
+      <div class="project-head"><div><h2 class="section-title">Projects & Research</h2>
+      <div class="projects">
+        <article class="project"><div class="project-banner banner-zepto"><span class="visual-mark">POWER BI & EXCEL</span></div><div class="project-body"><div class="project-meta"><span>01</span></div><h3>Zepto Grocery Analysis</h3><p>Interactive Power BI dashboard analysing grocery retail performance, product categories, outlet characteristics, customer ratings and sales KPIs. Tracks $997K total sales, 7K items and a 4.0 average rating.</p><div class="tags"><span>Power BI</span><span>Power Query</span><span>DAX</span><span>Excel</span></div><a class="project-link" href="https://github.com/Sahil242424/ZEPTO_Grocery_Analysis---PowerBi" target="_blank" rel="noopener">Open GitHub repository ↗</a></div></article>
+
+        <article class="project"><div class="project-banner banner-coffee"><span class="visual-mark">EXCEL</span></div><div class="project-body"><div class="project-meta"><span>02</span></div><h3>Coffee Shop Sales Analysis</h3><p>Excel analysis of 149,456 transaction records for a three-location coffee shop dataset. Uses Power Query, PivotTables and charts to explore sales trends, store performance, product mix and peak hours.</p><div class="tags"><span>Excel</span><span>Power Query</span><span>PivotTables</span><span>Dashboard</span></div><a class="project-link" href="https://github.com/Sahil242424/CoffeeShop_Sales_Analysis---Excel" target="_blank" rel="noopener">Open GitHub repository ↗</a></div></article>
+
+        <article class="project"><div class="project-banner banner-water"><span class="visual-mark">DS</span></div><div class="project-body"><div class="project-meta"><span>03</span></div><h3>Water Quality Analysis</h3><p>A data science mini-project repository focused on water quality analysis. Visit the repository for the notebook and project implementation.</p><div class="tags"><span>Python</span><span>Jupyter Notebook</span><span>Data Analysis</span></div><a class="project-link" href="https://github.com/Sahil242424/Water-Quality-Analysis" target="_blank" rel="noopener">Open GitHub repository ↗</a></div></article>
+
+        <article class="project"><div class="project-banner banner-tomato"><span class="visual-mark">DL</span></div><div class="project-body"><div class="project-meta"><span>04</span></div><h3>Tomato Leaf Disease Detection Using CNN Model</h3><p>A CNN-based project repository for detecting tomato leaf diseases from images. The repository includes the model project files and supporting documentation.</p><div class="tags"><span>Python</span><span>CNN</span><span>TensorFlow / Keras</span><span>Image Classification</span></div><a class="project-link" href="https://github.com/Sahil242424/Tomato-Leaf-Diseases-Detection-Using-CNN" target="_blank" rel="noopener">Open GitHub repository ↗</a></div></article>
+
+        <article class="project"><div class="project-banner banner-traffic"><span class="visual-mark">ML</span></div><div class="project-body"><div class="project-meta"><span>05</span></div><h3>Traffic Sign Classification</h3><p>A traffic-sign classification project using a convolutional neural network. The repository contains a Python Flask application, notebook, sample images and project report.</p><div class="tags"><span>Python</span><span>CNN</span><span>Flask</span><span>Jupyter Notebook</span></div><a class="project-link" href="https://github.com/Sahil242424/Traffic-Sign-Classification" target="_blank" rel="noopener">Open GitHub repository ↗</a></div></article>
+
+        <article class="project"><div class="project-banner banner-sentiment"><span class="visual-mark">PYTHON</span></div><div class="project-body"><div class="project-meta"><span>06</span></div><h3>Sentiment Analysis on Tweets</h3><p>A tweet sentiment analysis project repository. Explore the code and supporting project material in the repository.</p><div class="tags"><span>Python</span><span>NLP</span><span>Text Analysis</span></div><a class="project-link" href="https://github.com/Sahil242424/Sentiment_Analysis_On_Tweets" target="_blank" rel="noopener">Open GitHub repository ↗</a></div></article>
+
+        <article class="project"><div class="project-banner banner-research"><span class="visual-mark">ML</span></div><div class="project-body"><div class="project-meta"><span>07</span></div><h3>Machine Learning Based Classification Of Malnutrition Risk & Severity Levels Among Children: Evidence From Maharashtra, India - Research</h3><p>MSc dissertation using NFHS-5 Maharashtra data (8,007 child records). Evaluated six classification models; XGBoost achieved 61.5% binary and 38.1% severity accuracy. SHAP helped identify influential predictors.</p><div class="tags"><span>Python</span><span>Machine Learning</span><span>XGBoost</span><span>SHAP</span></div><a class="project-link" href="https://github.com/Sahil242424/Child-Malnutrition-Prediction-" target="_blank" rel="noopener">Open GitHub repository ↗</a></div></article>
+      </div>
+    </section>
+
+    <section class="block alt" id="experience"><div class="container">
+      <h2 class="section-title">Experience</h2>
+      <div class="experience"><article class="experience-card"><h3>Software Engineering Intern</h3><div class="meta">MHTECHIN Technologies · Pune, India · Feb 2024 - May 2024</div><ul><li>Maintained data integrity and site reliability across two WordPress production platforms (Main Site and Academy), serving 20,000+ registered users through QA testing, plugin management and content audits.</li><li>Collaborated with design and marketing teams to build and launch automated online workflows, contributing to a 30% increase in organic web traffic within the first quarter post-launch.</li><li>Analysed operational workflows and user data to detect display anomalies and plugin conflicts, resolving technical risks before they affected users.</li></ul></article>
+    </div></section>
+
+    <section class="block container" id="education">
+      <h2 class="section-title">Education</h2>
+      <div class="education" style="margin-top:35px">
+        <div class="timeline">
+          <div class="item"><span class="dot"></span><div class="date">SEP 2025 – JUL 2026</div><h3>MSc – Data Science</h3><p class="place">Heriot-Watt University · Dubai, UAE</p><p>Overall: 61.2% · Dissertation: 67% (Merit)</p></div>
+          <div class="item"><span class="dot"></span><div class="date">JUN 2022 – MAY 2024</div><h3>MSc – Information Technology</h3><p class="place">Ramnarain Ruia Autonomous College, University of Mumbai · India</p><p>CGPA: 6.62 / 10</p></div>
+          <div class="item"><span class="dot"></span><div class="date">JUN 2019 – MAY 2022</div><h3>BSc – Information Technology</h3><p class="place">Mulund College of Commerce, University of Mumbai · India</p><p>CGPA: 7.53 / 10</p></div>
+        </div>
+        <div><p class="eyebrow" style="margin-top:0">CERTIFICATIONS</p><div class="certs" style="grid-template-columns:1fr"><div class="cert">One Million Prompters – Dubai Future Foundation / DCAI</div><div class="cert">Associate Data Analyst – DataCamp</div><div class="cert">SQL (Basic) & SQL (Intermediate) – HackerRank</div><div class="cert">Microsoft Excel: Excel From Beginner to Advanced – Udemy</div><div class="cert">AWS Certified Machine Learning Specialty – Udemy</div></div><p class="eyebrow">LANGUAGES</p><div class="tags"><span>English – Full Professional Proficiency</span><span>Hindi – Full Professional Proficiency</span></div></div>
+      </div>
+    </section>
+
+    <section class="contact container" id="contact"><div class="contact-card">
+      <p class="eyebrow">LET'S CONNECT</p><h2>Let's make data<br><span class="gradient">work for people.</span></h2>
+      <p class="contact-copy">I am interested in opportunities across Data Analytics, Data Scientist and Business Intelligence. Please feel free to contact me about roles, collaborations or projects.</p>
+      <div class="contact-links"><a class="btn primary" href="mailto:ds.sahilbodke@gmail.com">Email me ↗</a><a class="btn secondary" href="https://www.linkedin.com/in/sahil-bodke-ae/" target="_blank" rel="noopener">LinkedIn profile ↗</a><a class="btn secondary" href="https://github.com/Sahil242424" target="_blank" rel="noopener">GitHub profile ↗</a></div>
+      <div class="contact-detail"><a href="tel:+971503562155">☎ +971-503562155</a><span>⌖ Dubai,United Arab Emirates</span><a href="mailto:ds.sahilbodke@gmail.com">✉ ds.sahilbodke@gmail.com</a></div>
+    </div></section>
+  </main>
+  <footer class="footer container"><a class="brand" href="#home"></span></a><span>© <span id="year"></span> Sahil Bodke Portfolio</span><a href="#home">Back to top ↑</a></footer>
+  <script>
+    const menuButton=document.querySelector('.menu');
+    const navLinks=document.querySelector('.navlinks');
+    menuButton.addEventListener('click',()=>{const opened=navLinks.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(opened));menuButton.textContent=opened?'✕':'☰';});
+    navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{navLinks.classList.remove('open');menuButton.setAttribute('aria-expanded','false');menuButton.textContent='☰';}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
